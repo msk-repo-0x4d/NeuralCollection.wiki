@@ -6,14 +6,12 @@ NeuralCollection is collection of short projects with neural network application
 
 <u>List of Releases</u>
 
-[v0.5.0 - First Release!!](../releases/tag/v0.5.0)
+[NeuralCollection v0.5.1!!](../releases/tag/v0.5.1)
 <pre>
-<b>v0.5.0 - First Release!!</b>
-<b>Release Date</b> - <i>2017-12-12 </i>
+<b>NeuralCollection v0.5.1</b>
 <b>Number of Projects</b> - <i>1</i>
 <b>Projects</b> - [<i>Sudoku v1.0.0</i>]
 <b><u>Sudoku v1.0.0</u></b>
-    <b>version</b> - <i>v1.0.0</i>
     <b>features</b>
         &#9656; load Sudoku to the board using an image file
             &#9657; several example images are provided
